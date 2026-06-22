@@ -22,10 +22,10 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'REEMPLAZAR_CON_TU_API_KEY',
-    appId: 'REEMPLAZAR_CON_TU_APP_ID',
-    messagingSenderId: 'REEMPLAZAR_CON_TU_SENDER_ID',
+    apiKey: 'AIzaSyDSbPkoHQ0mEP3c7fKtP_CYaW6f_-Ddmzs',
+    appId: '1:216643883245:android:84da553af3838f299b7ce4',
+    messagingSenderId: '216643883245',
     projectId: 'motel-hacienda-del-sauz',
-    storageBucket: 'motel-hacienda-del-sauz.appspot.com',
+    storageBucket: 'motel-hacienda-del-sauz.firebasestorage.app',
   );
 }

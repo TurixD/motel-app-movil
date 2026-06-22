@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216643883245",
+    "project_id": "motel-hacienda-del-sauz",
+    "storage_bucket": "motel-hacienda-del-sauz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216643883245:android:84da553af3838f299b7ce4",
+        "android_client_info": {
+          "package_name": "com.example.motel_app_movil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSbPkoHQ0mEP3c7fKtP_CYaW6f_-Ddmzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
