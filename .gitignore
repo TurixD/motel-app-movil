@@ -1,0 +1,13 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+.idea/
+android/.gradle/
+android/key.properties
+*.apk
+*.aab
+security/reporte_estatico.txt
+security/reporte_dinamico.pdf
